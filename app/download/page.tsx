@@ -62,12 +62,12 @@ export default function DownloadPage() {
           </Link>
         </div>
 
-        <Card className="mt-6 text-sm text-mist-300">
-          <strong className="text-mist-100">Heads up:</strong> Chrome only lets extensions be
-          installed this way (as an unpacked folder) when Developer mode is on, or by publishing
-          to the Chrome Web Store. This is the standard, safe way to try an extension before it's
-          published there — you're just pointing Chrome at files already on your own computer.
-        </Card>
+       <Card className="mt-6 text-sm text-mist-300">
+  <strong className="text-mist-100">Heads up:</strong> Chrome only lets extensions be
+  installed this way (as an unpacked folder) when Developer mode is on, or by publishing
+  to the Chrome Web Store. This is the standard, safe way to try an extension before it&apos;s
+  published there &mdash; you&apos;re just pointing Chrome at files already on your own computer.
+</Card>
 
         <h2 className="mt-10 font-display text-xl font-semibold text-mist-100">
           Step-by-step setup
@@ -93,16 +93,16 @@ export default function DownloadPage() {
         </ol>
 
         <Card className="mt-8 text-sm text-mist-300">
-          <p>
-            <strong className="text-mist-100">Once connected</strong>, open Instagram → Reels or
-            YouTube → Shorts and start scrolling. ScrollTrack counts a view once you move on to
-            the next Reel/Short after watching it for a couple of seconds — you'll see the live
-            counter update on your{" "}
-            <Link href="/dashboard" className="text-signal-violet hover:underline">
-              dashboard
-            </Link>{" "}
-            in real time.
-          </p>
+         <p>
+  <strong className="text-mist-100">Once connected</strong>, open Instagram &rarr; Reels or
+  YouTube &rarr; Shorts and start scrolling. ScrollTrack counts a view once you move on to
+  the next Reel/Short after watching it for a couple of seconds &mdash; you&apos;ll see the live
+  counter update on your{" "}
+  <Link href="/dashboard" className="text-signal-violet hover:underline">
+    dashboard
+  </Link>{" "}
+  in real time.
+</p>
         </Card>
 
         <p className="mt-8 text-xs text-mist-400">
