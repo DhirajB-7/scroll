@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>ScrollTrack</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="logo">S</div>
+      <span class="title">ScrollTrack</span>
+      <span id="status" class="status">● Inactive</span>
+    </header>
+
+    <div id="connect-view" class="view">
+      <p class="lead">Please log in to ScrollTrack</p>
+      <p class="hint">Open your dashboard → Settings, copy your extension token, and paste it below.</p>
+      <input id="token-input" type="text" placeholder="Paste extension token" />
+      <input id="apibase-input" type="text" placeholder="http://localhost:3000" />
+      <button id="connect-btn">Connect</button>
+      <p id="connect-error" class="error"></p>
+    </div>
+
+    <div id="stats-view" class="view hidden">
+      <p class="section-label">Today's Activity</p>
+
+      <div class="row">
+        <span class="row-label">🔥 Instagram</span>
+        <span class="row-value" id="ig-count">–</span>
+      </div>
+      <div class="row">
+        <span class="row-label">▶️ YouTube</span>
+        <span class="row-value" id="yt-count">–</span>
+      </div>
+      <div class="row">
+        <span class="row-label">⏱ Watch time</span>
+        <span class="row-value" id="watch-time">–</span>
+      </div>
+      <div class="row">
+        <span class="row-label">⭐ Score</span>
+        <span class="row-value" id="score">–</span>
+      </div>
+
+      <a id="dashboard-link" class="dashboard-link" href="http://localhost:3000/dashboard" target="_blank">
+        Open dashboard →
+      </a>
+      <button id="disconnect-btn" class="secondary">Disconnect</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
