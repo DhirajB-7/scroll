@@ -11,7 +11,7 @@
   },
   "permissions": ["storage", "alarms"],
   "host_permissions": [
-    "http://localhost:3000/*",
+    "https://scroll-u478-ten.vercel.app/*",
     "https://www.instagram.com/*",
     "https://www.youtube.com/*",
     "https://m.youtube.com/*"

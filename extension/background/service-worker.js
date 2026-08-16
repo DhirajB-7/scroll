@@ -11,7 +11,7 @@
  *  - Tracks a lightweight "Tracking: Active/Inactive" flag for the popup.
  */
 
-const DEFAULT_API_BASE = "http://localhost:3000";
+const DEFAULT_API_BASE = "https://scroll-u478-ten.vercel.app/";
 const QUEUE_KEY = "pendingEvents";
 const RETRY_ALARM = "scrolltrack-retry-queue";
 
